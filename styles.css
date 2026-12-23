@@ -57,7 +57,7 @@ h1 img{height:auto;margin-inline:auto;animation:skriv 1.7s .35s cubic-bezier(.5,
 #tjanster .service-group-name{display:none}
 #tjanster .price-item:not([hidden]){display:grid;grid-template-columns:1fr auto auto;gap:22px;align-items:center;margin:0;padding:13px 0;border:0;border-bottom:1px solid var(--linje);font-size:18px;background:none}
 #tjanster .price-item-name{font:400 18px/1.4 var(--font-body);color:var(--ink)}
-#tjanster .price-item-duration{display:none}
+#tjanster .price-item-duration{display:block;font:400 15.5px/1.4 var(--font-body);color:var(--mjuk);letter-spacing:0;margin:1px 0 0}
 #tjanster .price-item-price{display:block;text-align:right;white-space:nowrap}
 #tjanster .price-item-amount,#tjanster .price-item-from{display:inline;font:500 18px/1.4 var(--font-body);color:var(--ink);font-variant-numeric:tabular-nums;text-transform:lowercase;letter-spacing:0;margin:0}
 #tjanster .price-item-from::after{content:" "}
