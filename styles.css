@@ -109,7 +109,7 @@ blockquote::before,blockquote::after{content:"\201D"}
 .lordag{margin:12px 0 0;color:var(--mjuk);font-size:16px}
 .mejl:empty{display:none}
 .kontakt{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:24px;margin:36px 0 0}
-dt{font:400 21px/1.2 var(--serif);margin-bottom:8px}dd{margin:0 0 4px}
+.kontakt dt{font:400 21px/1.2 var(--serif);margin-bottom:8px}.kontakt dd{margin:0 0 4px}
 
 /* bra att veta */
 #bra-att-veta .faq-block{display:block;width:auto;max-width:none;margin:0;padding:0}
